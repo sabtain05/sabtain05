@@ -1,6 +1,6 @@
 # Hi! I'm Sabtain Ali
 
- **Software Engineer & Open Source Maintainer**
+ **Software Engineer**
 
 🎥**Some of my recent projects:**
 
